@@ -1,0 +1,17 @@
+// Check if the person is old enough to enter the nightclub (21)
+// Log a suitaable message to the console in both cases 
+
+
+let age = 22 
+
+// if less than 21 --> "You cannot enter the club!"
+// else            --> "Welcome!"
+
+
+let EntryReq = 21 
+
+if (age < 21) {
+    console.log("You cannot enter the club")
+} else {
+    console.log("Welcome!")
+}
